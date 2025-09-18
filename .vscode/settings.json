@@ -1,0 +1,24 @@
+{
+  // Enable ESLint for the following file types
+  "eslint.validate": ["javascript", "typescript", "vue"],
+
+  // Use ESLint to automatically fix issues on save
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "always"  // Automatically fix all ESLint issues on save
+  },
+
+  // Enable Prettier to format code on save
+  "editor.formatOnSave": true,
+
+  // Use Prettier as the default formatter
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+
+  // Enable ESLint as a formatter
+  "eslint.format.enable": true,
+
+  // Optional: Disable rule comments on the same line as the issue
+  "eslint.codeAction.disableRuleComment": {
+    "enable": true,
+    "location": "sameLine"
+  }
+}
